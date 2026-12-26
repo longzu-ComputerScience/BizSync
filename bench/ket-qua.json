@@ -1,0 +1,111 @@
+{
+ "doc": {
+  "demo": {
+   "goi": 10,
+   "nguong": 25,
+   "dung": 25,
+   "sot": 0,
+   "sai": 0
+  },
+  "ngoai_mau": {
+   "goi": 8,
+   "nguong": 20,
+   "dung": 18,
+   "sot": 2,
+   "sai": 0
+  }
+ },
+ "kiem_chung": {
+  "loi": {
+   "thiếu ba số 0": {
+    "ca": 43,
+    "bat_cau_trich": 43,
+    "bat_tat_ca": 43
+   },
+   "thừa một số 0": {
+    "ca": 43,
+    "bat_cau_trich": 43,
+    "bat_tat_ca": 43
+   },
+   "đảo hai chữ số": {
+    "ca": 43,
+    "bat_cau_trich": 43,
+    "bat_tat_ca": 43
+   },
+   "số bịa từ giá gói": {
+    "ca": 43,
+    "bat_cau_trich": 43,
+    "bat_tat_ca": 43
+   },
+   "lấy nhầm số và câu của tiêu chí khác": {
+    "ca": 43,
+    "bat_cau_trich": 0,
+    "bat_tat_ca": 43
+   },
+   "nhầm số khác trong cùng câu": {
+    "ca": 1,
+    "bat_cau_trich": 0,
+    "bat_tat_ca": 1
+   }
+  },
+  "ban_dung": 43,
+  "bao_nham": 4
+ },
+ "tinh_lai": {
+  "lan_dau_ms": 0.8,
+  "doi_kich_ban_ms": 3.2
+ },
+ "tim": {
+  "cong_ty": 50,
+  "toi_da_thay_doi": 3,
+  "trung_binh": {
+   "ban_dau": 3.1,
+   "tung_goi": 7.22,
+   "tung_buoc": 7.26,
+   "tim": 7.3
+  },
+  "hon_tung_goi": 0.08,
+  "hon_tung_buoc": 0.04,
+  "giay_trung_vi": 0.51,
+  "giay_lon_nhat": 0.9,
+  "trung_lam_hong": {
+   "chung": 0.84,
+   "theo_nltc": {
+    "it": {
+     "n": 12,
+     "ty_le": 1.0
+    },
+    "vua": {
+     "n": 22,
+     "ty_le": 0.86
+    },
+    "du": {
+     "n": 16,
+     "ty_le": 0.69
+    }
+   }
+  }
+ },
+ "so_cach": {
+  "cong_ty": 50,
+  "goi_moi_cong_ty": 9,
+  "chua_du": 295,
+  "mo_duoc": 211,
+  "ty_le_mo": 0.72,
+  "to_hop_trung_binh": 99,
+  "cach_trung_binh": 2.7,
+  "co_danh_doi": 0.6,
+  "re_nhat_khong_ben_nhat": 0.55,
+  "re_nhat_khong_giu_nhieu_nhat": 0.17,
+  "chiu_duoc": {
+   "re_nhat": 0.6,
+   "ben_nhat": 0.76
+  },
+  "chi_phi_trung_vi_trieu": {
+   "re_nhat": 25,
+   "ben_nhat": 25
+  },
+  "giay_trung_vi": 0.09
+ },
+ "tong_giay": 38.6
+}

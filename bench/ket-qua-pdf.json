@@ -1,0 +1,34 @@
+{
+ "cot": {
+  "demo": {
+   "nguong": 25,
+   "dung": 25,
+   "sot": 0,
+   "sai": 0,
+   "khac_ban_chu": []
+  },
+  "ngoai_mau": {
+   "nguong": 20,
+   "dung": 18,
+   "sot": 2,
+   "sai": 0,
+   "khac_ban_chu": []
+  }
+ },
+ "bang": {
+  "demo": {
+   "nguong": 25,
+   "dung": 25,
+   "sot": 0,
+   "sai": 0,
+   "khac_ban_chu": []
+  },
+  "ngoai_mau": {
+   "nguong": 20,
+   "dung": 18,
+   "sot": 2,
+   "sai": 0,
+   "khac_ban_chu": []
+  }
+ }
+}

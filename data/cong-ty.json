@@ -1,0 +1,61 @@
+{
+  "company": {
+    "id": "M", "name": "Công ty M", "synthetic": true,
+    "revenue": {"2025": 24900000000, "2024": 21000000000, "2023": 19200000000},
+    "liquid": 9000000000, "net_worth": 14200000000, "defaults": 0, "tax_done": true, "warranty": true,
+    "contracts": [
+      {"id": "H1", "name": "H1 đường liên xã", "kind": "road", "grade": 4, "value": 8600000000, "completed": "2024-05-20", "missing": []},
+      {"id": "H2", "name": "H2 đường tỉnh, đoạn 2", "kind": "road", "grade": 4, "value": 11200000000, "completed": "2023-09-15", "missing": ["biên bản nghiệm thu hoàn thành"]},
+      {"id": "H3", "name": "H3 nhà văn hoá", "kind": "civil", "grade": 3, "value": 5100000000, "completed": "2024-11-02", "missing": []},
+      {"id": "H4", "name": "H4 thiết bị phòng máy", "kind": "it", "grade": null, "value": 2300000000, "completed": "2024-08-30", "missing": []},
+      {"id": "H5", "name": "H5 hạ tầng khu dân cư", "kind": "infra", "grade": 4, "value": 6100000000, "completed": "2022-11-10", "missing": []}
+    ],
+    "ongoing": [
+      {"id": "D1", "name": "D1 trường tiểu học", "unpaid": 8400000000, "months_left": 6},
+      {"id": "D2", "name": "D2 kênh nội đồng", "unpaid": 4200000000, "months_left": 2}
+    ],
+    "staff": [
+      {"id": "N1", "name": "Chỉ huy trưởng 1", "role": "manager", "kinds": ["road", "infra"], "years": 7, "contracts": 3},
+      {"id": "N2", "name": "Chỉ huy trưởng 2", "role": "manager", "kinds": ["civil", "infra"], "years": 6, "contracts": 2},
+      {"id": "N3", "name": "Kỹ thuật 1", "role": "tech", "kinds": ["road", "infra"], "years": 5, "contracts": 3},
+      {"id": "N4", "name": "Kỹ thuật 2", "role": "tech", "kinds": ["road", "civil"], "years": 4, "contracts": 2},
+      {"id": "N5", "name": "Kỹ thuật 3", "role": "tech", "kinds": ["civil"], "years": 3, "contracts": 1},
+      {"id": "N6", "name": "Kỹ thuật 4", "role": "tech", "kinds": ["civil", "infra"], "years": 3, "contracts": 1},
+      {"id": "N7", "name": "An toàn 1", "role": "safety", "kinds": ["road", "civil", "infra"], "years": 5, "contracts": 3},
+      {"id": "N8", "name": "An toàn 2", "role": "safety", "kinds": ["road", "civil", "infra"], "years": 3, "contracts": 1}
+    ]
+  },
+  "partners": [
+    {
+      "id": "X", "name": "Đối tác X", "synthetic": true,
+      "revenue": {"2025": 27500000000, "2024": 26200000000, "2023": 24300000000},
+      "liquid": 7800000000, "net_worth": 18000000000, "defaults": 0, "tax_done": true, "warranty": true,
+      "contracts": [
+        {"id": "X1", "name": "X1 cải tạo đường huyện", "kind": "road", "grade": 4, "value": 17500000000, "completed": "2024-07-12", "missing": []},
+        {"id": "X2", "name": "X2 trường mầm non", "kind": "civil", "grade": 3, "value": 7000000000, "completed": "2023-12-20", "missing": []}
+      ],
+      "ongoing": [{"id": "DX", "name": "DX đường xã", "unpaid": 11200000000, "months_left": 4}],
+      "staff": [
+        {"id": "XN1", "name": "Chỉ huy trưởng của X", "role": "manager", "kinds": ["road", "civil"], "years": 8, "contracts": 4},
+        {"id": "XN2", "name": "Kỹ thuật của X", "role": "tech", "kinds": ["road", "civil"], "years": 4, "contracts": 2}
+      ]
+    },
+    {
+      "id": "Y", "name": "Đối tác Y", "synthetic": true,
+      "revenue": {"2025": 9100000000, "2024": 8300000000, "2023": 7200000000},
+      "liquid": 3000000000, "net_worth": 4100000000, "defaults": 0, "tax_done": true, "warranty": true,
+      "contracts": [{"id": "Y1", "name": "Y1 hạ tầng mạng trường học", "kind": "it", "grade": null, "value": 3000000000, "completed": "2025-03-18", "missing": []}],
+      "ongoing": [], "staff": []
+    }
+  ],
+  "levers": [
+    {"id": "doc-h2", "type": "document", "title": "Bổ sung biên bản nghiệm thu H2", "detail": "Hợp đồng đã làm xong nhưng chưa có biên bản nên chưa được tính", "days": 5, "cost": 8000000, "contract": "H2"},
+    {"id": "jv-x", "type": "partner", "title": "Liên danh với đối tác X", "detail": "Áp dụng cho gói xây lắp, mỗi bên nhận phần việc theo tỷ lệ", "days": 10, "cost": 25000000, "partner": "X", "share": 60, "fields": ["works"]},
+    {"id": "jv-y", "type": "partner", "title": "Liên danh với đối tác Y", "detail": "Áp dụng cho gói hàng hoá", "days": 10, "cost": 20000000, "partner": "Y", "share": 60, "fields": ["goods"]},
+    {"id": "hire", "type": "hire", "title": "Thuê thêm chỉ huy trưởng đường bộ", "detail": "Cần hợp đồng lao động và tài liệu kinh nghiệm", "days": 15, "monthly": 28000000, "person": {"id": "N9", "name": "Chỉ huy trưởng thuê thêm", "role": "manager", "kinds": ["road"], "years": 6, "contracts": 2}},
+    {"id": "hire-at", "type": "hire", "title": "Thuê thêm cán bộ an toàn", "detail": "Cần chứng chỉ an toàn còn hiệu lực", "days": 7, "monthly": 14000000, "person": {"id": "N10", "name": "Cán bộ an toàn thuê thêm", "role": "safety", "kinds": ["road", "civil", "infra"], "years": 3, "contracts": 1}},
+    {"id": "settle-d2", "type": "settle", "title": "Quyết toán sớm hợp đồng D2", "detail": "Hết phần chưa thanh toán nên không còn chiếm nguồn lực hàng tháng", "days": 20, "cost": 15000000, "ongoing": "D2"}
+  ],
+  "credit_days": 7,
+  "credit_fee": 0.5
+}

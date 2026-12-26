@@ -1,9 +1,9 @@
-"""PoC BidTwin: kiểm ba câu hỏi quyết định trước khi xây MVP.
+"""Phép thử ban đầu của BizSync: ba câu hỏi phải trả lời trước khi xây PoC.
 
 THẬT      : giá gói, mức tối thiểu của hợp đồng tương tự (goi_thau_that.csv, báo trích từ E-HSMT).
 SUY RA    : doanh thu = 1,5 x giá/1,08; nguồn lực tài chính = 30% giá (công thức mẫu cho hợp đồng dưới 12 tháng).
 GIẢ LẬP   : doanh nghiệp, đòn bẩy, chi phí đòn bẩy (đơn vị quy ước), thời gian thực hiện 8 tháng.
-Chạy      : python thu_mo_phong.py   (dưới 1 phút)
+Chạy      : python bench/thu_mo_phong.py   (vài giây)
 """
 import csv, itertools, pathlib, statistics as st
 import numpy as np

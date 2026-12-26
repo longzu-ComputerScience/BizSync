@@ -1,6 +1,11 @@
 # Chỉ giữ ở máy
 archive/
+var/
+proposal/*_EN.*
+proposal/*.docx
 
 __pycache__/
+.pytest_cache/
 .env
 node_modules/
+~$*

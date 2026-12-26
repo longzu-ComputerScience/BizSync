@@ -45,7 +45,7 @@ Nguồn: [vnptai.io/sovereign-intelligence-now](https://vnptai.io/sovereign-inte
 
 - Đội tối đa 5 người, không đổi thành viên sau khi BTC xác nhận.
 - Không dùng mã, tài nguyên hay ý tưởng của bên thứ ba khi chưa có văn bản cho phép. Thư viện mã nguồn mở phải ghi giấy phép.
-- Không dùng dữ liệu cá nhân chưa được phép. Dữ liệu người dùng thật phải ẩn danh theo Nghị định 13/2023/NĐ-CP.
+- Không dùng dữ liệu cá nhân chưa được phép. Dữ liệu người dùng thật phải ẩn danh theo Nghị định 13/2023/NĐ-CP. Từ 01/01/2026 nghị định này đã được thay bằng Luật 91/2025/QH15 và [Nghị định 356/2025/NĐ-CP](https://luatvietnam.vn/dan-su/nghi-dinh-356-2025-nd-cp-quy-dinh-chi-tiet-luat-bao-ve-du-lieu-ca-nhan-422896-d1.html), nên proposal dẫn luật mới.
 - Đội giữ quyền sở hữu trí tuệ với sản phẩm và mã nguồn.
 
 Liên hệ BTC: vnptai@vnpt.vn, 088 956 1166.
