@@ -1,0 +1,6 @@
+# Chỉ giữ ở máy
+archive/
+
+__pycache__/
+.env
+node_modules/
